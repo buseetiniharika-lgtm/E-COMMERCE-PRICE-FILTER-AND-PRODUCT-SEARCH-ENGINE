@@ -1,7 +1,4 @@
 # E-COMMERCE-PRICE-FILTER-AND-PRODUCT-SEARCH-ENGINE
-An e-commerce price filter narrows product listings to a shopper's budget, while a product search engine retrieves and ranks matching items from the catalog in response to queries.
-# 🛒 E-Commerce Price Filter and Product Search Engine
-
 ## 📌 Project Description
 
 The **E-Commerce Price Filter and Product Search Engine** is a project developed using Data Structures and Algorithms concepts in C. It helps users search for products and filter them based on their prices.
